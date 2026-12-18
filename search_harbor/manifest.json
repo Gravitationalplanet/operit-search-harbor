@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "api_version": "2.0.1",
+  "toolpkg_id": "local.operit.search_harbor",
+  "version": "1.2.2",
+  "main": "dist/main.js",
+  "author": [
+    "Gravitationalplanet"
+  ],
+  "enabled_by_default": true,
+  "display_name": {
+    "zh": "拾光 · 综合搜索",
+    "en": "Search Harbor"
+  },
+  "description": {
+    "zh": "八源搜索、网站目录、网页与 PDF 批读、字段对照、引用综述和搜图预览。统一管理账号和用量。",
+    "en": "Direct web search, page reading and account management."
+  },
+  "subpackages": [
+    {
+      "id": "search_harbor",
+      "entry": "dist/tools.js",
+      "enabled_by_default": true,
+      "display_name": {
+        "zh": "综合搜索",
+        "en": "Search Harbor"
+      },
+      "description": {
+        "zh": "综合搜索。search 查公开网页、限站或双源交叉核对，fetch 提取公开网页正文，site_map 网站目录，batch_read 批读和字段对照，images 搜图，answer 引用综述，status 看来源与额度。",
+        "en": "Web search, fusion, fetch and availability."
+      }
+    }
+  ],
+  "logo": "harbor",
+  "resources": [
+    {
+      "key": "harbor",
+      "path": "resources/logo.svg",
+      "mime": "image/svg+xml"
+    }
+  ]
+}
